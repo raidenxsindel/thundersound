@@ -12,25 +12,26 @@
 
   <style>
     /* ==========================================================================
-       1. ETHEREAL STORM & EDENIAN TWILIGHT PALETTE
+       1. DEEP INDIGO-VIOLET & TWILIGHT SOULMATE PALETTE
        ========================================================================== */
     :root {
-      --bg-outer-top: #7989c8;
-      --bg-outer-mid: #b9c4eb;
-      --bg-outer-bot: #6d78b8;
+      --bg-outer-top: #1c1438;
+      --bg-outer-mid: #3a236b;
+      --bg-outer-bot: #171230;
 
-      --sheet-bg: #eef1fc;
-      --panel-frosted: rgba(255, 255, 255, 0.72);
-      --panel-tint: rgba(218, 224, 248, 0.65);
+      --sheet-bg: #231846;
+      --panel-frosted: rgba(45, 31, 86, 0.78);
+      --panel-tint: rgba(58, 41, 108, 0.72);
 
-      --ink-indigo: #28306e;
-      --ink-violet: #5e3b96;
-      --ink-storm: #2c6fa8;
-      --ink-body: #323966;
-      --ink-muted: #67709e;
+      --ink-indigo: #dcd4ff;
+      --ink-violet: #a992fa;
+      --ink-storm: #6ea8ff;
+      --ink-body: #e5e0fa;
+      --ink-muted: #a69cd4;
 
-      --line-soft: rgba(74, 88, 158, 0.35);
-      --line-strong: rgba(52, 64, 128, 0.65);
+      --gold-star: #d4c46a;
+      --line-soft: rgba(154, 146, 206, 0.32);
+      --line-strong: rgba(173, 165, 228, 0.62);
 
       --font-display: 'Cinzel', serif;
       --font-script: 'Pinyon Script', cursive;
@@ -50,9 +51,9 @@
       font-family: var(--font-serif);
       color: var(--ink-body);
       background:
-        radial-gradient(circle at 18% 12%, rgba(157, 78, 221, 0.32), transparent 42%),
-        radial-gradient(circle at 84% 20%, rgba(76, 201, 240, 0.34), transparent 45%),
-        linear-gradient(175deg, var(--bg-outer-top) 0%, var(--bg-outer-mid) 48%, var(--bg-outer-bot) 100%);
+        radial-gradient(circle at 20% 15%, rgba(92, 53, 168, 0.55), transparent 46%),
+        radial-gradient(circle at 82% 22%, rgba(77, 136, 255, 0.32), transparent 48%),
+        linear-gradient(175deg, var(--bg-outer-top) 0%, var(--bg-outer-mid) 50%, var(--bg-outer-bot) 100%);
       display: flex;
       justify-content: center;
       align-items: flex-start;
@@ -68,8 +69,8 @@
       border: 2px solid var(--line-strong);
       border-radius: 14px;
       box-shadow:
-        0 20px 55px rgba(27, 34, 77, 0.35),
-        0 0 0 7px rgba(255, 255, 255, 0.28);
+        0 24px 60px rgba(10, 6, 26, 0.65),
+        0 0 0 7px rgba(139, 126, 214, 0.22);
       overflow: hidden;
       position: relative;
     }
@@ -78,10 +79,10 @@
     .greek-border {
       height: 18px;
       width: 100%;
-      background-color: rgba(114, 128, 194, 0.22);
+      background-color: rgba(65, 43, 124, 0.55);
       background-image:
-        linear-gradient(90deg, rgba(61, 74, 140, 0.45) 50%, transparent 50%),
-        linear-gradient(rgba(61, 74, 140, 0.45) 50%, transparent 50%);
+        linear-gradient(90deg, rgba(167, 158, 224, 0.35) 50%, transparent 50%),
+        linear-gradient(rgba(167, 158, 224, 0.35) 50%, transparent 50%);
       background-size: 18px 18px;
       border-top: 1px solid var(--line-soft);
       border-bottom: 1px solid var(--line-soft);
@@ -92,7 +93,7 @@
       content: "";
       position: absolute;
       inset: 4px;
-      border: 1px solid rgba(255, 255, 255, 0.65);
+      border: 1px solid rgba(212, 204, 255, 0.32);
       pointer-events: none;
     }
 
@@ -106,7 +107,7 @@
       flex-wrap: wrap;
       gap: 10px;
       padding: 10px 20px;
-      background: linear-gradient(90deg, rgba(122, 138, 206, 0.35), rgba(176, 155, 224, 0.35), rgba(122, 138, 206, 0.35));
+      background: linear-gradient(90deg, rgba(64, 41, 122, 0.7), rgba(92, 53, 168, 0.65), rgba(52, 65, 138, 0.7));
       border-bottom: 1px solid var(--line-soft);
       font-family: var(--font-mono);
       font-size: 0.72rem;
@@ -119,7 +120,7 @@
       align-items: center;
       gap: 8px;
       font-size: 0.85rem;
-      color: var(--ink-violet);
+      color: var(--ink-storm);
     }
 
     /* ==========================================================================
@@ -132,7 +133,7 @@
       padding: 18px 20px;
       align-items: center;
       background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.65), rgba(225, 231, 252, 0.45));
+        linear-gradient(180deg, rgba(57, 37, 110, 0.72), rgba(35, 24, 70, 0.85));
       border-bottom: 1px solid var(--line-soft);
     }
 
@@ -158,7 +159,8 @@
       font-weight: 700;
       letter-spacing: 0.08em;
       line-height: 1.05;
-      color: var(--ink-indigo);
+      color: #efeaff;
+      text-shadow: 0 2px 14px rgba(110, 168, 255, 0.35);
       text-transform: uppercase;
     }
 
@@ -189,15 +191,15 @@
       cursor: pointer;
       color: var(--ink-indigo);
       transition: all 0.22s ease;
-      box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.7);
+      box-shadow: inset 0 0 0 1px rgba(196, 186, 255, 0.14);
     }
 
     .icon-tile-btn:hover,
     .icon-tile-btn.active {
-      background: rgba(255, 255, 255, 0.96);
-      border-color: var(--ink-violet);
+      background: rgba(76, 52, 145, 0.92);
+      border-color: var(--ink-storm);
       transform: translateY(-2px);
-      box-shadow: 0 6px 14px rgba(94, 59, 150, 0.16);
+      box-shadow: 0 6px 18px rgba(77, 136, 255, 0.25);
     }
 
     .icon-tile-label {
@@ -231,7 +233,7 @@
       border: 1px solid var(--line-soft);
       border-radius: 10px;
       padding: 8px;
-      box-shadow: 0 6px 18px rgba(52, 64, 128, 0.1);
+      box-shadow: 0 8px 22px rgba(12, 8, 30, 0.4);
     }
 
     .square-art-box {
@@ -240,7 +242,7 @@
       border-radius: 6px;
       overflow: hidden;
       border: 1px solid var(--line-soft);
-      background: #dce3fa;
+      background: #482780;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -258,7 +260,7 @@
       padding: 5px 10px;
       border-radius: 999px;
       border: 1px solid var(--line-soft);
-      background: rgba(255, 255, 255, 0.85);
+      background: rgba(58, 38, 112, 0.85);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -267,6 +269,11 @@
       font-size: 1.02rem;
       font-weight: 600;
       color: var(--ink-indigo);
+    }
+
+    .pill-caption-banner span:first-child,
+    .pill-caption-banner span:last-child {
+      color: var(--gold-star);
     }
 
     .left-note-box {
@@ -281,6 +288,10 @@
 
     .left-note-box p + p {
       margin-top: 10px;
+    }
+
+    .left-note-box strong {
+      color: var(--ink-storm);
     }
 
     /* --- RIGHT COLUMN: WIDECARD HEADER + BANNER FRAME + EDITORIAL PROSE --- */
@@ -311,6 +322,10 @@
       gap: 8px;
     }
 
+    .ribbon-heading span:first-child {
+      color: var(--ink-storm);
+    }
+
     .ribbon-sub {
       font-family: var(--font-mono);
       font-size: 0.7rem;
@@ -334,6 +349,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      background: #2f1f5c;
     }
 
     .wide-banner-inner img {
@@ -358,6 +374,16 @@
     }
 
     .editorial-copy-card strong {
+      color: var(--ink-storm);
+    }
+
+    .editorial-copy-card code {
+      background: rgba(24, 16, 52, 0.7);
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--line-soft);
+      font-family: var(--font-mono);
+      font-size: 0.85em;
       color: var(--ink-indigo);
     }
 
@@ -390,22 +416,24 @@
       padding: 11px 14px;
       border-radius: 8px;
       border: 1px solid var(--line-soft);
-      background: rgba(255, 255, 255, 0.8);
+      background: rgba(34, 23, 68, 0.82);
       text-decoration: none;
       color: var(--ink-indigo);
       transition: all 0.2s ease;
     }
 
     .archive-pill-link:hover {
-      border-color: var(--ink-violet);
-      background: #ffffff;
+      border-color: var(--ink-storm);
+      background: rgba(74, 48, 138, 0.92);
       transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(77, 136, 255, 0.2);
     }
 
     .archive-pill-link span.title {
       font-family: var(--font-mono);
       font-size: 0.76rem;
       font-weight: 700;
+      color: var(--ink-storm);
     }
 
     .archive-pill-link span.desc {
@@ -418,7 +446,7 @@
        ========================================================================== */
     .zine-bottom-bar {
       padding: 11px 20px;
-      background: linear-gradient(90deg, rgba(110, 125, 196, 0.35), rgba(157, 78, 221, 0.22), rgba(76, 201, 240, 0.25));
+      background: linear-gradient(90deg, rgba(58, 37, 110, 0.85), rgba(88, 50, 160, 0.75), rgba(49, 63, 135, 0.85));
       border-top: 1px solid var(--line-soft);
       display: flex;
       justify-content: space-between;
@@ -434,7 +462,7 @@
       display: flex;
       gap: 10px;
       font-size: 0.95rem;
-      color: var(--ink-violet);
+      color: var(--gold-star);
     }
 
     /* ==========================================================================
@@ -507,21 +535,21 @@
 
       <nav class="tile-nav-grid" aria-label="Primary Sections">
         <button class="icon-tile-btn active" data-view="home" type="button">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5e3b96" stroke-width="1.7">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b9a4ff" stroke-width="1.7">
             <path d="M12 3l2.4 6.2L21 11.5l-6.6 2.3L12 20l-2.4-6.2L3 11.5l6.6-2.3L12 3z"/>
           </svg>
           <span class="icon-tile-label">Home</span>
         </button>
 
         <button class="icon-tile-btn" data-view="lore" type="button">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2c6fa8" stroke-width="1.7">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6ea8ff" stroke-width="1.7">
             <polygon points="13 2 4 14 11.5 14 10.5 22 20 10 12.5 10 13 2"/>
           </svg>
           <span class="icon-tile-label">Dynamics</span>
         </button>
 
         <button class="icon-tile-btn" data-view="archive" type="button">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5e3b96" stroke-width="1.7">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b9a4ff" stroke-width="1.7">
             <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
             <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
           </svg>
@@ -529,7 +557,7 @@
         </button>
 
         <button class="icon-tile-btn" data-view="notes" type="button">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#28306e" stroke-width="1.7">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6ea8ff" stroke-width="1.7">
             <circle cx="12" cy="12" r="8"/>
             <path d="M12 4v16M4 12h16"/>
           </svg>
@@ -548,7 +576,7 @@
       <aside class="left-zine-col">
         <div class="square-frame-card">
           <div class="square-art-box" id="square-art-box">
-            <!-- Populated from SITE_CONFIG.images.squareFrameUrl or pastel storm/violet placeholder -->
+            <!-- Populated from SITE_CONFIG.images.squareFrameUrl or custom Raiden × Sindel crest -->
           </div>
           <div class="pill-caption-banner">
             <span>✦</span>
@@ -574,7 +602,7 @@
 
         <div class="wide-banner-card">
           <div class="wide-banner-inner" id="wide-banner-box">
-            <!-- Populated from SITE_CONFIG.images.wideBannerUrl or dreamy storm-horizon placeholder -->
+            <!-- Populated from SITE_CONFIG.images.wideBannerUrl or twilight storm placeholder -->
           </div>
         </div>
 
@@ -629,7 +657,7 @@
         notice: "Raiden × Sindel — Mortal Kombat",
         scriptKicker: "Raiden & Sindel",
         shipTitle: "THUNDERSOUND",
-        handleTag: "// thundersound.archive"
+        handleTag: ""
       },
 
       // 2. Gambar & Label Kolom Kiri & Kanan
@@ -646,14 +674,14 @@
 
       // 3. Catatan Singkat di Kolom Kiri (di bawah bingkai kotak)
       leftColumnNote: [
-        "<strong>Thundersound</strong> is a pairing between Lord Raiden and Queen Sindel from Mortal Kombat -- a pairing that is measured celestial restraint with imperial poise.",
+        "<strong>Thundersound</strong> is a <strong>pairing between Lord Raiden and Queen Sindel from Mortal Kombat</strong> -- a pairing that is measured celestial restraint with imperial poise.",
         "Feel free to explore the tabs above for ship dynamics introduction, external links, and archives."
       ],
 
       // 4. Paragraf Utama di Tab "Home"
       homeContent: {
         paragraphs: [
-          "In this blog: I talk, post analysis, make edits, make GIFs, make fanfics, posts facts, reblog, share—from canon to fanon material—anything related about the pairing Raiden/Sindel from the Mortal Kombat franchise. Posts might not be daily, but I'll try.",
+          "In this blog: <strong>I talk, post analysis, make edits, make GIFs, make fanfics, posts facts, reblog, share—from canon to fanon material—anything related</strong> about the pairing Raiden/Sindel from the Mortal Kombat franchise. Posts might not be daily, but I'll try.",
           "The reason why this blog was created is to declare my love for this pairing and to help everyone get to know the pairing.."
         ]
       },
@@ -661,8 +689,12 @@
       // 5. Paragraf di Tab "Dynamics"
       dynamicsContent: {
         paragraphs: [
-          "<strong>Lord Raiden:</strong> Observant, disciplined, and deeply bound to duty, carrying centuries of quiet resolve beneath a calm exterior.",
-          "<strong>Queen Sindel:</strong> Regal, perceptive, and effortlessly composed—blending royal authority with an understated romantic depth that complements Raiden's stillness."
+          "<strong><center>Lord Raiden</center></strong>",
+          "Thunder God appointed to be Earthrealm's Protector by the Elder Gods. Raiden is <strong>observant, disciplined, and deeply bound to duty</strong>, carrying centuries of quiet resolve beneath a calm exterior. Beneath that stoic mask he wears, hides a supressed growth, open, and playful side of him.",
+          "<strong><center>Queen Sindel</center></strong>",
+          "Queen of Edenia. Sindel is <strong>regal, perceptive, and effortlessly composed</strong>—blending royal authority with an understated depth. She carries the struggle of being a victim, her role as a mother, and as well carrying immense guilt and her biggest fear; losing authority and sense of self.",
+          "<strong><center>Relationship</center></strong>",
+          "Though usually on opposing sides, <strong>Raiden and Sindel were implied allies through an ancient pact between Earthrealm and Edenia</strong> before Shao Kahn's conquest. Exploring this forgotten past could add emotional depth to the story by highlighting Edenia's fall and Sindel's corruption as a personal loss for Raiden."
         ]
       },
 
@@ -696,11 +728,11 @@
       // 7. Paragraf di Tab "Notes"
       notesContent: {
         paragraphs: [
-          "⚠All my public profiles (TikTok, Tumblr, Instagram, etc.) are spaces dedicated solely to showcasing my artwork and hobbies. To protect my energy and personal boundaries, I do not use these accounts for everyday socialising or making personal friends.",
+          "All my public profiles (TikTok, Tumblr, Instagram, etc.) <strong>are spaces dedicated solely to showcasing</strong> my artwork and hobbies. To protect my energy and personal boundaries, I do not use these accounts for everyday socialising or making personal friends.",
           "Please interact solely regarding the content; if you engage in personal interactions or try to be friend me, you do so at your own risk! I would be most grateful if you could regard me as an anonymous individual, known only for sharing my fondness for Raiden and Sindel.",
-          "• I don't own Raiden and Sindel in any other ways and will never not own them. I'm not posessive of them.",
-          "• I ship other characters as a multifandom and I'm I acknowledge them deeply as part NRS & MK character. If anyone likes raiden and sindel or the ship itself, I'm glad and that makes me happy.",
-          "• Don't try to be competitive with me when it comes to loving raidel ESPECIALLY on Oshikatsu and shipping wars part I don't tolerate hate towards myself."
+          "⠀⠀• I don't own Raiden and Sindel in any other ways and will never not own them. I'm not posessive of them.",
+          "⠀⠀• I ship other characters as a multifandom and I'm I acknowledge them deeply as part NRS & MK character. If anyone likes raiden and sindel or the ship itself, I'm glad and that makes me happy.",
+          "⠀⠀• Don't try to be competitive with me when it comes to loving raidel ESPECIALLY on Oshikatsu and shipping wars part I don't tolerate hate towards myself."
         ]
       },
 
@@ -717,18 +749,34 @@
       return `
         <svg viewBox="0 0 240 240" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
           <defs>
-            <linearGradient id="sqSky" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#c9d5f8"/>
-              <stop offset="55%" stop-color="#e3daf7"/>
-              <stop offset="100%" stop-color="#9cb5ed"/>
+            <radialGradient id="logoBg" cx="50%" cy="48%" r="65%">
+              <stop offset="0%" stop-color="#522c91"/>
+              <stop offset="100%" stop-color="#3e1e73"/>
+            </radialGradient>
+            <linearGradient id="boltFill" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#4d88ff" stop-opacity="0.45"/>
+              <stop offset="100%" stop-color="#3b6ce0" stop-opacity="0.72"/>
             </linearGradient>
           </defs>
-          <rect width="240" height="240" fill="url(#sqSky)"/>
-          <circle cx="120" cy="116" r="66" fill="rgba(255,255,255,0.45)" stroke="#5e3b96" stroke-width="1.2" stroke-dasharray="3 4"/>
-          <!-- Crown Motif -->
-          <path d="M84 102L94 74L111 88L120 68L129 88L146 74L156 102Z" fill="rgba(157,78,221,0.28)" stroke="#5e3b96" stroke-width="1.6"/>
-          <!-- Lightning Accent -->
-          <path d="M126 112L104 144H120L112 174L138 138H121L126 112Z" fill="rgba(76,201,240,0.35)" stroke="#2c6fa8" stroke-width="1.6"/>
+
+          <!-- Deep Royal Purple Backdrop -->
+          <rect width="240" height="240" fill="url(#logoBg)"/>
+
+          <!-- Outer Dashed Celestial Circle -->
+          <circle cx="120" cy="120" r="102" fill="none" stroke="#9b92cf" stroke-width="1.35" stroke-dasharray="4 6"/>
+
+          <!-- Inner Solid Ring & Diamond Frame -->
+          <circle cx="120" cy="120" r="85" fill="none" stroke="#9b92cf" stroke-width="1.5"/>
+          <polygon points="120,6 226,120 120,234 14,120" fill="none" stroke="#9b92cf" stroke-width="1.35"/>
+
+          <!-- Small Gold Star Orb at Top Apex -->
+          <circle cx="120" cy="19" r="5" fill="#d4c46a" stroke="#9b92cf" stroke-width="1"/>
+
+          <!-- 3-Point Royal Crown (Sindel) -->
+          <polygon points="78,104 88,66 105,84 120,58 135,84 152,66 162,104" fill="#633cc2" stroke="#9b92cf" stroke-width="2" stroke-linejoin="miter"/>
+
+          <!-- Glowing Periwinkle Lightning Bolt Overlapping Crown (Raiden) -->
+          <polygon points="129,82 96,136 121,136 111,196 146,130 121,130" fill="url(#boltFill)" stroke="#62a4ff" stroke-width="2.2" stroke-linejoin="round"/>
         </svg>
       `;
     }
@@ -738,16 +786,16 @@
         <svg viewBox="0 0 460 172" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <linearGradient id="bannerWash" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#9bb0eb"/>
-              <stop offset="50%" stop-color="#e9e4fa"/>
-              <stop offset="100%" stop-color="#8da8e8"/>
+              <stop offset="0%" stop-color="#361e66"/>
+              <stop offset="50%" stop-color="#4e2d8f"/>
+              <stop offset="100%" stop-color="#283575"/>
             </linearGradient>
           </defs>
           <rect width="460" height="172" fill="url(#bannerWash)"/>
-          <path d="M0 118 Q115 92 230 116 T460 108 L460 172 L0 172 Z" fill="rgba(255,255,255,0.52)"/>
-          <path d="M0 136 Q140 118 280 134 T460 128 L460 172 L0 172 Z" fill="rgba(125,142,212,0.28)"/>
-          <circle cx="230" cy="72" r="32" fill="rgba(255,255,255,0.65)" stroke="#5e3b96" stroke-width="1"/>
-          <text x="230" y="77" text-anchor="middle" fill="#28306e" font-family="Cinzel, serif" font-size="13" letter-spacing="4">THUNDERSOUND</text>
+          <path d="M0 118 Q115 92 230 116 T460 108 L460 172 L0 172 Z" fill="rgba(110, 168, 255, 0.16)"/>
+          <path d="M0 136 Q140 118 280 134 T460 128 L460 172 L0 172 Z" fill="rgba(26, 17, 56, 0.45)"/>
+          <circle cx="230" cy="72" r="32" fill="rgba(45, 31, 86, 0.75)" stroke="#9b92cf" stroke-width="1"/>
+          <text x="230" y="77" text-anchor="middle" fill="#dcd4ff" font-family="Cinzel, serif" font-size="13" letter-spacing="4">THUNDERSOUND</text>
         </svg>
       `;
     }
